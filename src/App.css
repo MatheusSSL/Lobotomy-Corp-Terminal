@@ -259,7 +259,7 @@ header {
   flex-wrap: wrap;
 }
 
-.filtro-btn {
+.filtro {
   background-color: #111111;
   border: 1px solid #555342;
   color: #EFECC0;
@@ -270,11 +270,11 @@ header {
   transition: 0.2s;
 }
 
-.filtro-btn:hover {
+.filtro:hover {
   border-color: #EFECC0;
 }
 
-.filtro-btn.active {
+.filtro.active {
   background-color: #EFECC0;
   color: #080808;
 }

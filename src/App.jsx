@@ -124,7 +124,7 @@ function App() {
 
               <div className='filtros-risco'>
                 {['TODOS', 'ZAYIN', 'TETH', 'HE', 'WAW', 'ALEPH'].map((nivel) => (
-                  <button key={nivel} className={filtroRisco === nivel ? `filtro-btn active risco-${nivel}` : 'filtro-btn'} onClick={() => setFiltroRisco(nivel)}>{nivel}</button>
+                  <button key={nivel} className={filtroRisco === nivel ? `filtro active risco-${nivel}` : 'filtro'} onClick={() => setFiltroRisco(nivel)}>{nivel}</button>
                 ))}
               </div>
             </div>
